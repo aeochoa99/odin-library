@@ -1,6 +1,6 @@
 const library = [];
 
-function Book(title, author, pages, readStatus) {
+function Book(title, author, pages, readStatus, id) {
     if (!new.target) {
         throw Error("You must use the 'new' operator to call the constructor.");
     }
@@ -9,6 +9,7 @@ function Book(title, author, pages, readStatus) {
     this.author = author;
     this.pages = pages;
     this.readStatus = readStatus;
+    this.id = id;
 }
 
 function addBookToLibrary(title, author, pages, readStatus) {
