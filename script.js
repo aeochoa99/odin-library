@@ -19,3 +19,9 @@ function addBookToLibrary(title, author, pages, readStatus) {
 
     library.push(book);
 }
+
+function displayBooks() {
+    for (let i = 0; i < library.length; i++) {
+        console.log(library[i]);
+    }
+}
