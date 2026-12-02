@@ -10,3 +10,9 @@ function Book(title, author, pages, readStatus) {
     this.pages = pages;
     this.readStatus = readStatus;
 }
+
+function addBookToLibrary(title, author, pages, readStatus) {
+    const book = new Book(title, author, pages, readStatus);
+
+    library.push(book);
+}
