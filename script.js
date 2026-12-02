@@ -13,7 +13,9 @@ function Book(title, author, pages, readStatus, id) {
 }
 
 function addBookToLibrary(title, author, pages, readStatus) {
-    const book = new Book(title, author, pages, readStatus);
+    const id = crypto.randomUUID();
+
+    const book = new Book(title, author, pages, readStatus, id);
 
     library.push(book);
 }
