@@ -127,6 +127,10 @@ h1 {
   background-color: var(--main-bg);
 }
 
+table {
+  width: 50%;
+}
+
 table, th {
   border: var(--table-border);
 }
