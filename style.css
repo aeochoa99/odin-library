@@ -65,6 +65,7 @@ h6 {
   --accent: #B47A45;
 
   --header-bg: #E8D9C5;
+  --header-text: #51392C;
   --table-odd: #FFFFFF;
   --table-even: #F4EBDD;
   --table-border: 1px solid #E4D6C5;
@@ -129,6 +130,10 @@ h1 {
 
 table {
   width: 50%;
+}
+
+th {
+  color: var(--header-text);
 }
 
 table, th {
