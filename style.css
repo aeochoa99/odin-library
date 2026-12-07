@@ -63,6 +63,13 @@ h6 {
   --sidebar-bg: #51392C;
   --main-bg: #F8F3EB;
   --accent: #B47A45;
+
+  --header-bg: #E8D9C5;
+  --table-odd: #FFFFFF;
+  --table-even: #F4EBDD;
+  --table-border: 1px solid #E4D6C5;
+  --odd-row-text: #705D50;
+  --even-row-text: #352820;
 }
 
 h1 {
