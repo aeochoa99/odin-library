@@ -120,6 +120,9 @@ h1 {
 }
 
 .main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   grid-column: 2 / 3;
   background-color: var(--main-bg);
 }
