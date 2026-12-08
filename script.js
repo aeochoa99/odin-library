@@ -5,7 +5,7 @@ const authorField = document.querySelector("#author");
 const pagesField = document.querySelector("#pages");
 const readStatusField = document.querySelector("#status");
 
-const submitButton = document.querySelector("#submit");
+const form = document.querySelector("form");
 
 function Book(title, author, pages, readStatus, id) {
     if (!new.target) {
