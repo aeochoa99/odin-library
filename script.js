@@ -7,6 +7,8 @@ const readStatusField = document.querySelector("#status");
 
 const form = document.querySelector("form");
 
+const tableBody = document.querySelector("tbody");
+
 function Book(title, author, pages, readStatus, id) {
     if (!new.target) {
         throw Error("You must use the 'new' operator to call the constructor.");
@@ -28,9 +30,7 @@ function addBookToLibrary(title, author, pages, readStatus) {
 }
 
 function displayBooks() {
-    for (let i = 0; i < library.length; i++) {
-        console.log(library[i]);
-    }
+    
 }
 
 form.addEventListener("submit", (event) => {
