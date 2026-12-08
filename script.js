@@ -9,6 +9,8 @@ const form = document.querySelector("form");
 
 const tableBody = document.querySelector("tbody");
 
+let libraryIndex = 0;
+
 function Book(title, author, pages, readStatus, id) {
     if (!new.target) {
         throw Error("You must use the 'new' operator to call the constructor.");
@@ -29,9 +31,27 @@ function addBookToLibrary(title, author, pages, readStatus) {
     library.push(book);
 }
 
-function displayBooks() {
-    
-}
+function displayBooks(index) {
+    const newRow = document.createElement("tr");
+    tableBody.append(newRow);
+
+    const title = document.createElement("td");
+    title.textContent = library[index].title;
+    newRow.append(title);
+
+    const author = document.createElement("td");
+    author.textContent = library[index].author;
+    newRow.append(author);
+
+
+    const pages = document.createElement("td");
+    pages.textContent = library[index].pages;
+    newRow.append(pages);
+
+    const readStatus = document.createElement("td");
+    readStatus.textContent = library[index].readStatus;
+    newRow.append(readStatus);
+    }
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -42,4 +62,6 @@ form.addEventListener("submit", (event) => {
     const readStatus = readStatusField.value;
 
     addBookToLibrary(title, author, pages, readStatus);
+    displayBooks(libraryIndex);
+    libraryIndex++;
 });
