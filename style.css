@@ -166,6 +166,11 @@ input::placeholder {
   color: var(--placeholder-text);
 }
 
+input:user-invalid,
+select:user-invalid {
+  border: 2px solid red;
+}
+
 select:invalid {
   color: var(--placeholder-text);
 }
