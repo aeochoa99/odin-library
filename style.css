@@ -153,12 +153,13 @@ h2, label {
 
 input, select {
   height: 40px;
-}
-
-input {
   border: var(--input-border);
   border-radius: 5px;
   padding-left: 7px;
+}
+
+input {
+  
 }
 
 .status-buttons {
