@@ -123,6 +123,7 @@ h1 {
 .sidebar {
   display: flex;
   justify-content: center;
+  align-items: baseline;
   grid-column: 1 / 2;
   grid-row: 2 / 3;
   background-color: var(--sidebar-bg);
@@ -131,9 +132,17 @@ h1 {
 form {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 40px;
+  width: 95%;
   margin-top: 20px;
-  width: 75%;
+  height: fit-content;
+  padding: 30px;
+  background-color: var(--form-bg);
+}
+
+h2, label {
+  color: var(--header-footer-bg);
 }
 
 .form-field {
@@ -142,13 +151,19 @@ form {
   gap: 5px;
 }
 
+input, select {
+  height: 40px;
+}
+
 .status-buttons {
   display: flex;
   justify-content: space-around;
 }
 
-.status-buttons > button {
-  width: 40%;
+.action-buttons {
+  display: flex;
+  justify-content: end;
+  gap: 10px;
 }
 
 .main {
