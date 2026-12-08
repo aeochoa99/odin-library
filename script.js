@@ -52,6 +52,13 @@ function displayBooks(index) {
     const readStatus = document.createElement("td");
     readStatus.textContent = library[index].readStatus;
     newRow.append(readStatus);
+
+    const deleteFromLibrary = document.createElement("td");
+    newRow.append(deleteFromLibrary);
+
+    const deleteButton = document.createElement("button");
+    deleteButton.textContent = "Delete from library";
+    deleteFromLibrary.append(deleteButton);
 }
 
 form.addEventListener("submit", (event) => {

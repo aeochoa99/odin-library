@@ -78,7 +78,9 @@ h6 {
   --button-hover: #8A5D38;
   --secondary-button-hover: #DCC8AD;
   --fields-bg: #FFFFFF;
-
+  --delete-button-text: #8A5D50;
+  --delete-hover: #F2DFD9;
+  --delete-hover-text: #A94442;
 }
 
 h1 {
@@ -239,4 +241,19 @@ th {
 table, th, td {
   text-align: center;
   border: var(--table-border);
+}
+
+td > button {
+  padding: 5px 10px 5px 10px;
+  background-color: var(--header-bg);
+  color: var(--delete-button-text);
+}
+
+td > button:hover {
+  background-color: var(--delete-hover);
+  color: var(--delete-hover-text);
+}
+
+td {
+  padding: 5px;
 }
