@@ -76,6 +76,7 @@ h6 {
   --input-border: 2px solid #D8C6B2;
   --placeholder-text: #A18D7A;
   --button-hover: #8A5D38;
+  --secondary-button-hover: #DCC8AD;
   --fields-bg: #FFFFFF;
 
 }
@@ -182,6 +183,35 @@ select option {
   display: flex;
   justify-content: end;
   gap: 10px;
+}
+
+button {
+  padding: 8px 15px 8px 15px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+.action-buttons > button:first-of-type {
+  background-color: var(--header-bg);
+  color: var(--header-text);
+}
+
+.action-buttons > button:last-of-type {
+  background-color: var(--header-text);
+  color: var(--table-odd);
+}
+
+.action-buttons > button:last-of-type:hover {
+  background-color: var(--button-hover);
+}
+
+.action-buttons > button:first-of-type:hover {
+  background-color: var(--secondary-button-hover);
 }
 
 .main {
