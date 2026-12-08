@@ -158,10 +158,6 @@ input, select {
   padding-left: 7px;
 }
 
-input {
-  
-}
-
 .status-buttons {
   display: flex;
   justify-content: space-around;
