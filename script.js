@@ -32,3 +32,14 @@ function displayBooks() {
         console.log(library[i]);
     }
 }
+
+form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const title = titleField.value;
+    const author = authorField.value;
+    const pages = pagesField.value;
+    const readStatus = readStatusField.value;
+
+    addBookToLibrary(title, author, pages, readStatus);
+});
