@@ -131,14 +131,15 @@ h1 {
 form {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 40px;
   margin-top: 20px;
+  width: 75%;
 }
 
 .form-field {
   display: flex;
-  justify-content: space-between;
-  gap: 30px;
+  flex-direction: column;
+  gap: 5px;
 }
 
 .main {
