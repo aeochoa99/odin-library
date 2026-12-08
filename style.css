@@ -73,7 +73,7 @@ h6 {
   --even-row-text: #352820;
 
   --form-bg: #FAF6F0;
-  --input-border: 1px solid #D8C6B2;
+  --input-border: 2px solid #D8C6B2;
   --placeholder-text: #A18D7A;
   --button-hover: #8A5D38;
 
@@ -153,6 +153,12 @@ h2, label {
 
 input, select {
   height: 40px;
+}
+
+input {
+  border: var(--input-border);
+  border-radius: 5px;
+  padding-left: 7px;
 }
 
 .status-buttons {
