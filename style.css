@@ -71,6 +71,12 @@ h6 {
   --table-border: 1px solid #E4D6C5;
   --odd-row-text: #705D50;
   --even-row-text: #352820;
+
+  --form-bg: #FAF6F0;
+  --input-border: 1px solid #D8C6B2;
+  --placeholder-text: #A18D7A;
+  --button-hover: #8A5D38;
+
 }
 
 h1 {
