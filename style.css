@@ -257,3 +257,17 @@ td > button:hover {
 td {
   padding: 5px;
 }
+
+tbody > tr:nth-child(odd) {
+  background-color: var(--table-odd);
+  color: var(--odd-row-text);
+}
+
+tbody > tr:nth-child(even) {
+  background-color: var(--table-even);
+  color: var(--even-row-text);
+}
+
+th[colspan="5"] {
+  background-color: var(--header-bg);
+}
