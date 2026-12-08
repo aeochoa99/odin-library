@@ -1,9 +1,9 @@
 const library = [];
 
-const title = document.querySelector("#title");
-const author = document.querySelector("#author");
-const pages = document.querySelector("#pages");
-const readStatus = document.querySelector("#status");
+const titleField = document.querySelector("#title");
+const authorField = document.querySelector("#author");
+const pagesField = document.querySelector("#pages");
+const readStatusField = document.querySelector("#status");
 
 const submitButton = document.querySelector("#submit");
 
