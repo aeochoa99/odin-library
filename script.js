@@ -33,6 +33,7 @@ function addBookToLibrary(title, author, pages, readStatus) {
 
 function displayBooks(index) {
     const newRow = document.createElement("tr");
+    newRow.setAttribute("data-id", `${library[index].id}`);
     tableBody.append(newRow);
 
     const title = document.createElement("td");
@@ -51,7 +52,7 @@ function displayBooks(index) {
     const readStatus = document.createElement("td");
     readStatus.textContent = library[index].readStatus;
     newRow.append(readStatus);
-    }
+}
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
