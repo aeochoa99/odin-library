@@ -165,6 +165,14 @@ input::placeholder {
   color: var(--placeholder-text);
 }
 
+select:invalid {
+  color: var(--placeholder-text);
+}
+
+select option {
+  color: var(--even-row-text);
+}
+
 .status-buttons {
   display: flex;
   justify-content: space-around;
