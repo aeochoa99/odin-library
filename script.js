@@ -5,6 +5,8 @@ const author = document.querySelector("#author");
 const pages = document.querySelector("#pages");
 const readStatus = document.querySelector("#status");
 
+const submitButton = document.querySelector("#submit");
+
 function Book(title, author, pages, readStatus, id) {
     if (!new.target) {
         throw Error("You must use the 'new' operator to call the constructor.");
