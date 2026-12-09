@@ -44,7 +44,6 @@ function displayBooks(index) {
     author.textContent = library[index].author;
     newRow.append(author);
 
-
     const pages = document.createElement("td");
     pages.textContent = library[index].pages;
     newRow.append(pages);
@@ -57,6 +56,7 @@ function displayBooks(index) {
     newRow.append(deleteFromLibrary);
 
     const deleteButton = document.createElement("button");
+    deleteButton.id = "delete";
     deleteButton.textContent = "Delete from library";
     deleteFromLibrary.append(deleteButton);
 }
@@ -72,4 +72,15 @@ form.addEventListener("submit", (event) => {
     addBookToLibrary(title, author, pages, readStatus);
     displayBooks(libraryIndex);
     libraryIndex++;
+});
+
+tableBody.addEventListener("click", (event) => {
+    if (event.target.matches("#delete")) {
+        const row = event.target.closest("[data-id]");
+        for (let i = 0; i < library.length; i++) {
+            if (library[i].id === row.dataset.id) {
+                row.remove();
+            }
+        }
+    }
 });
