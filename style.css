@@ -230,6 +230,7 @@ button:hover {
 }
 
 table {
+  margin-top: 20px;
   table-layout: fixed;
   width: 50%;
 }
