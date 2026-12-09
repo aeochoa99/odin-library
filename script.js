@@ -67,7 +67,7 @@ form.addEventListener("submit", (event) => {
     const title = titleField.value;
     const author = authorField.value;
     const pages = pagesField.value;
-    const readStatus = readStatusField.value;
+    const readStatus = readStatusField.options[readStatusField.selectedIndex].text;
 
     addBookToLibrary(title, author, pages, readStatus);
     displayBooks(libraryIndex);
