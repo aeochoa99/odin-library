@@ -272,3 +272,18 @@ tbody > tr:nth-child(even) {
 th[colspan="5"] {
   background-color: var(--header-bg);
 }
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+a {
+  color: var(--header-bg);
+}
+
+a:hover {
+  color: var(--accent);
+}
