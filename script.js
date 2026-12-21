@@ -49,8 +49,16 @@ function displayBooks(index) {
     newRow.append(pages);
 
     const readStatus = document.createElement("td");
-    readStatus.textContent = library[index].readStatus;
     newRow.append(readStatus);
+
+    const toggleStatus = document.createElement("button");
+    toggleStatus.id = "toggle-status";
+    if (library[index].readStatus === "Not read") {
+        toggleStatus.textContent = "Not read";
+    } else {
+        toggleStatus.textContent = "Read";
+    }
+    readStatus.append(toggleStatus);
 
     const deleteFromLibrary = document.createElement("td");
     newRow.append(deleteFromLibrary);
@@ -81,6 +89,13 @@ tableBody.addEventListener("click", (event) => {
             if (library[i].id === row.dataset.id) {
                 row.remove();
             }
+        }
+    } else if (event.target.matches("#toggle-status")) {
+        const readStatus = event.target.closest("#toggle-status");
+        if (readStatus.textContent === "Not read") {
+            readStatus.textContent = "Read";
+        } else {
+            readStatus.textContent = "Not read";
         }
     }
 });
